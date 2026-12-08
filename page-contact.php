@@ -22,13 +22,20 @@ get_header();
         </div>
     </div>
     <aside class="contact-details reveal">
-        <div class="label">Dummy contact details</div>
-        <h2>We are ready when your details are.</h2>
-        <p>These placeholders can be replaced once the final business address, phone number, and social links are
-        confirmed.</p>
+        <div class="label">Contact details</div>
+        <h2>Speak with our team.</h2>
+        <p>Contact our directors for business enquiries or our sales executive for product requirements and bulk quotes.</p>
         <div class="detail-list">
-        <div><span>Email</span><a href="mailto:info@pureoriginagro.com">info@pureoriginagro.com</a></div>
-        <div><span>Phone</span><a href="tel:+919876543210">+91 98765 43210</a></div>
+        <div><span>Directors</span>
+            <p>Sanjay Kumar &amp; Simranjit Kaur</p>
+            <p><a href="tel:+919425268956">+91-94252 68956</a></p>
+            <a href="mailto:md@pureoriginagro.com">md@pureoriginagro.com</a>
+        </div>
+        <div><span>Sales Executive</span>
+            <p>Amarjeet Singh Gill</p>
+            <p><a href="tel:+919878506955">+91-98785 06955</a></p>
+            <a href="mailto:sales@pureoriginagro.com">sales@pureoriginagro.com</a>
+        </div>
         <div><span>Office</span>
             <p>Sun Hairtez Suncity A201, Shyama Prasad Mukarji Ward, Jagdalpur, Bastar, Chhattisgarh, 494001</p>
         </div>
@@ -44,7 +51,7 @@ get_header();
     <div>
         <div class="label">Fast route</div>
         <h2>Need a bulk quote?</h2>
-    </div><a class="btn btn-outline" href="mailto:info@pureoriginagro.com">Email us now <b>↗</b></a>
+    </div><a class="btn btn-outline" href="mailto:sales@pureoriginagro.com">Email us now <b>↗</b></a>
     </div>
 </section>
 
