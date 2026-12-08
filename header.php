@@ -23,7 +23,7 @@
 <body <?php body_class(); ?>>
   <?php if ( function_exists( 'wp_body_open' ) ) { wp_body_open(); } ?>
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <div class="utility-bar"><div class="wrap"><span>Rooted in India. Growing connections worldwide.</span><a href="mailto:info@pureoriginagro.com">info@pureoriginagro.com</a></div></div>
+  <div class="utility-bar"><div class="wrap"><span>Rooted in India. Growing connections worldwide.</span><a href="mailto:sales@pureoriginagro.com">sales@pureoriginagro.com</a></div></div>
   <header id="site-header">
       <div class="wrap nav"><a class="logo" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="<?php esc_attr_e( 'Pure Origin Agro home', 'wptuts' ); ?>"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/logo-pure-origin-agro.png' ); ?>" alt="<?php esc_attr_e( 'Pure Origin Agro', 'wptuts' ); ?>"></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation"><span></span><span></span><span></span></button>
